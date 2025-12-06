@@ -1,0 +1,32 @@
+notes page
+
+
+Active Pages (Swipe Onboarding Flow)
+page-swipe-welcome - "Ignorance Debt" (Welcome page with "Take control" button)
+page-swipe-life-stage - "Let's get started" (Life stage selection)
+Contains cards: lifeStageCard, todosCard, todoDetailCard
+page-swipe-common-debts - "common debts" (Common debts selection)
+page-swipe-debt-detail - "calculating debt" (Debt detail per debt)
+page-swipe-complete - "You're all set" (Completion page)
+Hidden/Unused Pages
+page-swipe-todos - Hidden (old todos page, no longer used)
+page-swipe-todo-detail - Hidden (todo detail card moved to page-swipe-life-stage)
+Old Onboarding Pages (Hidden, kept for reference)
+page-onboarding-1 - "Let's get started" (Old format)
+page-onboarding-todo-detail - "calculating debt" (Old format)
+page-onboarding-common-debts - "common debts" (Old format)
+page-onboarding-debt-detail - "calculating debt" (Old format)
+Main App
+page-main - Main dashboard (Today's time investment, priorities, moments)
+
+
+Active Pages (System ID → Visible Title)
+System Page ID	Visible Page Title/Header	Subtitle/Label
+page-swipe-welcome	"Ignorance Debt"	"Every action has a price tag."
+page-swipe-life-stage	"Let's get started"	"Tell me about yourself"
+(Card: todosCard)	"To start off"	"What are your to-dos this week?"
+(Card: todoDetailCard)	"calculating debt"	(Dynamic todo name)
+page-swipe-common-debts	"common debts"	"what takes up your time?"
+page-swipe-debt-detail	"calculating debt"	(Dynamic debt name)
+page-swipe-complete	"You're all set"	"Ready to track your ignorance debt"
+page-main	"Ignorance Debt"	(Dashboard - "Today's overview" header)
