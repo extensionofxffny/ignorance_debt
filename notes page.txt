@@ -30,3 +30,6 @@ page-swipe-common-debts	"common debts"	"what takes up your time?"
 page-swipe-debt-detail	"calculating debt"	(Dynamic debt name)
 page-swipe-complete	"You're all set"	"Ready to track your ignorance debt"
 page-main	"Ignorance Debt"	(Dashboard - "Today's overview" header)
+
+
+hello updat4e
